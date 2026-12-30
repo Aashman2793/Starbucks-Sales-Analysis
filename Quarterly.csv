@@ -1,0 +1,9 @@
+Period,End,SalesYoY_pct,OrdersYoY_pct,TicketYoY_pct,Stores,Revenue_USDm,OperatingIncome_USDm,Margin_pct,Source
+FY23 Q1,2023-01-01,10,1,9,17381,6551.3,1212.4,18.5,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q1-Fiscal-2024-Results/default.aspx
+FY23 Q2,2023-04-02,12,6,5,17482,6380.6,1217.9,19.1,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q2-Fiscal-2024-Results/default.aspx
+FY23 Q3,2023-07-02,7,1,6,17592,6737.8,1463.9,21.7,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q3-Fiscal-2024-Results/default.aspx
+FY23 Q4,2023-10-01,8,2,6,17810,6900,1601.4,23.2,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/default.aspx
+FY24 Q1,2023-12-31,5,1,4,17931,7120.7,1520.8,21.4,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q1-Fiscal-2024-Results/default.aspx
+FY24 Q2,2024-03-31,-3,-7,4,18065,6380,1148.3,18,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q2-Fiscal-2024-Results/default.aspx
+FY24 Q3,2024-06-30,-2,-6,3,18198,6816.7,1432.7,21,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q3-Fiscal-2024-Results/default.aspx
+FY24 Q4,2024-09-29,-6,-10,4,18424,6691.9,1253.5,18.7,https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/default.aspx
